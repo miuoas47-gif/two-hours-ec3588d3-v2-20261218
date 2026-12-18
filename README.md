@@ -1,8 +1,8 @@
 # Dream Overtime (Unpaid)
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-Two%20Hours%20Late%2C%20One%20Perfect%20Excuse-blue)](https://make.fun/competitions/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
-[![GitHub repo](https://img.shields.io/badge/GitHub-miuoas47--gif%2Ftwo--hours--ec3588d3--v2--20261218-black)](https://github.com/miuoas47-gif/two-hours-ec3588d3-v2-20261218)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+[![make.fun · u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3.svg)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
+[![rank](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3/miuoas47-gif/two-hours-ec3588d3-v2-20261218/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
+[![reward](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3/miuoas47-gif/two-hours-ec3588d3-v2-20261218/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
 
 An entry for the make.fun competition
 [Two Hours Late, One Perfect Excuse](https://make.fun/competitions/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
